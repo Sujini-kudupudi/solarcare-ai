@@ -1,0 +1,19 @@
+[project]
+name = "solarcare-ai"
+version = "1.0.0"
+description = "Intelligent solar inverter troubleshooting and maintenance assistant"
+requires-python = ">=3.11,<3.13"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+filterwarnings = [
+    "ignore::DeprecationWarning",
+]
+markers = [
+    "live: tests that call the real Gemini API (need GEMINI_API_KEY)",
+]
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"

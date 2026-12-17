@@ -1,0 +1,17 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.git/
+.env
+storage/
+data/raw/
+data/processed/
+evaluation/results*.json
+*.pdf
+README.md
+tests/
+PY

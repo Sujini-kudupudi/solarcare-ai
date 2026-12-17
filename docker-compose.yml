@@ -1,0 +1,16 @@
+services:
+  solarcare-ai:
+    build: .
+    ports:
+      - "8501:8501"
+    env_file:
+      - .env
+    volumes:
+      - solarcare-storage:/app/storage
+      - solarcare-data:/app/data
+    restart: unless-stopped
+
+volumes:
+  solarcare-storage:
+  solarcare-data:
+PY
